@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">
+      <h1>Claude Chat</h1>
+      <button class="btn-clear" id="clearBtn" title="清空对话">新对话</button>
+    </header>
+
+    <div class="chat-messages" id="messages">
+      <div class="welcome">
+        <div class="welcome-icon">✦</div>
+        <h2>你好，我是 Claude</h2>
+        <p>由 Anthropic API 驱动，随时为你提供帮助。</p>
+      </div>
+    </div>
+
+    <div class="chat-input-area">
+      <div class="input-wrapper">
+        <textarea
+          id="userInput"
+          placeholder="输入消息… (Shift+Enter 换行, Enter 发送)"
+          rows="1"
+        ></textarea>
+        <button class="btn-send" id="sendBtn" title="发送">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13" />
+            <path d="M22 2L15 22L11 13L2 9L22 2Z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
